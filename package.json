@@ -1,6 +1,6 @@
 {
   "name": "white-label-mediator",
-  "version": "5.0.2",
+  "version": "5.0.3",
   "description": "Lightweight standards-based TypeScript event bus for loosely coupled browser, Node.js, and progressively enhanced applications with optional typed events.",
   "sideEffects": false,
   "main": "dist/index.js",
@@ -108,5 +108,9 @@
       "require": "./dist/index.js",
       "default": "./dist/index.js"
     }
+  },
+  "overrides": {
+    "glob": "14.0.7",
+    "minimatch": "11.0.10"
   }
 }
